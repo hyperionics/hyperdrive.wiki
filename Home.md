@@ -1,3 +1,3 @@
-[So far]
-[To Do]
-[Pretty figures]
+[[So far]]
+[[To Do]]
+[[Pretty figures]]
