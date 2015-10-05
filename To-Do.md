@@ -8,7 +8,7 @@
 ## Would be nice
 - [x] Try to make results array structured. 
     - [x] Actual column headings much better than having to guess at indices again 
-    - [now have dictionary of views of results array, ad6760492d055069fded85fce694bb4badb130ee]
+    - [now have dictionary of views of results array, #ad67604]
 - [ ] Use astropy for coordinates/elements stuff, maybe
     - [ ] See if using SkyCoord would slow things down
 - [x] Clean up plot
